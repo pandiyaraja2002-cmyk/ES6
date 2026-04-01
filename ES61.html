@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6</title>
+</head>
+<body>
+
+    <script>
+
+    //ES6 using Object
+    const person ={
+        name: "Kiran",
+        age:23,
+        country:"India"
+    }
+    const {name, age} = person;
+    console.log(`Destructured Name: ${name}, Age: ${age}`);
+
+    //ES6 using Array
+    const fruits =["Apple","Orange","Banana","Grapes"];
+    const [a, b] = fruits;
+    console.log(`Fruits: ${a}, ${b}`);
+
+    // Ternary Operator
+    const mark = 95;
+    const r = mark >= 45 ? Pass : Fail;
+    document.getElementById("Result:", r);
+
+
+
+    // Spread Operator
+    const array1 = [10,20,30,40,50];
+    const array2 = [60,70,80,90,95];
+    const combine = [...array1, ...array2];
+    console.log(combine);
+
+
+
+   
+    </script>
+
+    
+</body>
+</html>
